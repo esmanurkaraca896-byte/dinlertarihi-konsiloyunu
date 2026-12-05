@@ -1,0 +1,1923 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7 Ekümenik Konsil &amp; Hıristiyanlık Tarihi Yolculuğu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-obsidian: #090b12;
+      --bg-slate: #111625;
+      --west-amber: #b47b2b;
+      --west-gold: #f0be5b;
+      --east-violet: #6d3b8e;
+      --east-lilac: #b88ce0;
+      --emerald-accent: #1ea885;
+      --crimson-alert: #e04848;
+      --glass-bg: rgba(17, 22, 37, 0.78);
+      --glass-border: rgba(240, 190, 91, 0.26);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-obsidian);
+      color: #f4f5f9;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 18% 15%, rgba(180, 123, 43, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 20%, rgba(109, 59, 142, 0.22), transparent 46%),
+        radial-gradient(circle at 50% 90%, rgba(30, 168, 133, 0.08), transparent 50%);
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Cinzel', serif;
+    }
+
+    .panel-3d {
+      background: linear-gradient(155deg, rgba(24, 31, 52, 0.9), rgba(12, 16, 29, 0.94));
+      border: 1px solid var(--glass-border);
+      box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.55),
+        0 2px 0 rgba(255, 255, 255, 0.07) inset,
+        0 -4px 14px rgba(0, 0, 0, 0.45) inset;
+      backdrop-filter: blur(14px);
+    }
+
+    .btn-3d {
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease, filter 0.16s ease;
+      box-shadow: 0 5px 0 rgba(0, 0, 0, 0.55), 0 10px 20px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-3d:hover:not(:disabled) {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+      box-shadow: 0 7px 0 rgba(0, 0, 0, 0.6), 0 14px 24px rgba(240, 190, 91, 0.18);
+    }
+
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.5), 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    #splash-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(240, 190, 91, 0.22), transparent 50%),
+        radial-gradient(circle at 50% 65%, rgba(109, 59, 142, 0.25), transparent 55%),
+        #070910;
+      transition: opacity 0.65s ease, transform 0.65s ease, visibility 0.65s ease;
+    }
+
+    #splash-screen.splash-hide {
+      opacity: 0;
+      transform: scale(1.05);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .splash-3d-stage {
+      perspective: 1100px;
+    }
+
+    .splash-emblem-3d {
+      width: 144px;
+      height: 144px;
+      border-radius: 34px;
+      transform-style: preserve-3d;
+      animation: splashCrossReveal 3.4s ease-in-out infinite;
+      background: linear-gradient(145deg, rgba(240, 190, 91, 0.26), rgba(109, 59, 142, 0.32));
+      border: 1.5px solid rgba(240, 190, 91, 0.72);
+      box-shadow:
+        0 0 50px rgba(240, 190, 91, 0.38),
+        0 20px 45px rgba(0, 0, 0, 0.75),
+        inset 0 0 24px rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    @keyframes splashCrossReveal {
+      0% { transform: rotateY(-22deg) rotateX(8deg) scale(0.92); }
+      50% { transform: rotateY(22deg) rotateX(-6deg) scale(1.04); }
+      100% { transform: rotateY(-22deg) rotateX(8deg) scale(0.92); }
+    }
+
+    .cross-life-orb {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 16px;
+      transition: all 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+    }
+
+    .cross-life-orb.active-orb {
+      background: radial-gradient(circle at 30% 28%, #fff4cc, #f0be5b 55%, #8a5614 100%);
+      color: #1a1206;
+      border: 1.5px solid #ffe8a3;
+      box-shadow:
+        0 0 14px rgba(240, 190, 91, 0.65),
+        0 4px 10px rgba(0, 0, 0, 0.5),
+        inset 0 2px 3px rgba(255, 255, 255, 0.7);
+      transform: translateY(-1px) scale(1);
+    }
+
+    .cross-life-orb.lost-orb {
+      background: radial-gradient(circle at 35% 35%, #272b3b, #121520 85%);
+      color: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: inset 0 3px 6px rgba(0, 0, 0, 0.8);
+      transform: scale(0.9);
+    }
+
+    .orb-shake {
+      animation: orbHit 0.45s ease;
+    }
+
+    @keyframes orbHit {
+      0%, 100% { transform: translateX(0) scale(0.9); }
+      25% { transform: translateX(-5px) scale(0.85); }
+      75% { transform: translateX(5px) scale(0.85); }
+    }
+
+    .council-pin-3d {
+      perspective: 700px;
+      transform-style: preserve-3d;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), filter 0.25s ease;
+    }
+
+    .council-pin-3d:hover {
+      transform: translateY(-6px) scale(1.07) rotateX(6deg);
+      z-index: 30;
+    }
+
+    .pin-cap-3d {
+      background: linear-gradient(145deg, rgba(240, 190, 91, 0.95), rgba(166, 108, 29, 0.95));
+      color: #161007;
+      box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.6),
+        0 0 18px rgba(240, 190, 91, 0.35),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.7);
+    }
+
+    .pin-cap-east {
+      background: linear-gradient(145deg, rgba(169, 118, 224, 0.96), rgba(92, 43, 133, 0.96));
+      color: #ffffff;
+      box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.6),
+        0 0 18px rgba(184, 140, 224, 0.4),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.45);
+    }
+
+    .pin-cap-completed {
+      background: linear-gradient(145deg, rgba(46, 204, 161, 0.95), rgba(18, 118, 92, 0.95));
+      color: #ffffff;
+      box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.6),
+        0 0 18px rgba(30, 168, 133, 0.45),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.55);
+    }
+
+    .pin-cap-locked {
+      background: linear-gradient(145deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.95));
+      color: #94a3b8;
+      border-color: rgba(148, 163, 184, 0.25);
+    }
+
+    .timeline-track {
+      background: linear-gradient(90deg, rgba(180, 123, 43, 0.25), rgba(109, 59, 142, 0.3), rgba(30, 168, 133, 0.22));
+      border: 1px solid rgba(240, 190, 91, 0.25);
+    }
+
+    .finale-3d-cube-wrap {
+      perspective: 1200px;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .finale-3d-monument {
+      width: 128px;
+      height: 128px;
+      position: relative;
+      transform-style: preserve-3d;
+      animation: monumentSpin 12s linear infinite;
+    }
+
+    @keyframes monumentSpin {
+      0% { transform: rotateX(-20deg) rotateY(0deg); }
+      50% { transform: rotateX(16deg) rotateY(180deg); }
+      100% { transform: rotateX(-20deg) rotateY(360deg); }
+    }
+
+    .monument-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 22px;
+      border: 1.5px solid rgba(240, 190, 91, 0.75);
+      background: radial-gradient(circle at 30% 30%, rgba(240, 190, 91, 0.32), rgba(109, 59, 142, 0.36) 70%, rgba(12, 16, 28, 0.92));
+      box-shadow: 0 0 32px rgba(240, 190, 91, 0.28), inset 0 0 22px rgba(255, 255, 255, 0.14);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      backface-visibility: visible;
+    }
+
+    .face-front  { transform: translateZ(64px); }
+    .face-back   { transform: rotateY(180deg) translateZ(64px); }
+    .face-right  { transform: rotateY(90deg) translateZ(64px); }
+    .face-left   { transform: rotateY(-90deg) translateZ(64px); }
+    .face-top    { transform: rotateX(90deg) translateZ(64px); }
+    .face-bottom { transform: rotateX(-90deg) translateZ(64px); }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(11, 15, 26, 0.6);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(240, 190, 91, 0.35);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(240, 190, 91, 0.6);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amber-400/30 selection:text-amber-200">
+
+  <!-- 1. SPLASH SCREEN -->
+  <div id="splash-screen" role="dialog" aria-label="Uygulama Açılış Ekranı">
+    <div class="max-w-md w-full mx-4 p-8 rounded-3xl panel-3d text-center relative overflow-hidden">
+      <div class="absolute -top-20 -left-20 w-52 h-52 rounded-full bg-amber-500/15 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-20 -right-20 w-52 h-52 rounded-full bg-purple-600/20 blur-3xl pointer-events-none"></div>
+
+      <div class="splash-3d-stage mx-auto mb-6 flex items-center justify-center">
+        <div class="splash-emblem-3d">
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-[0_8px_18px_rgba(240,190,91,0.75)]">
+            <defs>
+              <linearGradient id="crossGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#fff4c7" />
+                <stop offset="55%" stop-color="#f0be5b" />
+                <stop offset="100%" stop-color="#9e6312" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="46" fill="none" stroke="url(#crossGoldGrad)" stroke-width="2" stroke-dasharray="5 5" opacity="0.7" />
+            <rect x="52" y="18" width="16" height="84" rx="4" fill="url(#crossGoldGrad)" stroke="#fff3c4" stroke-width="1.2" />
+            <rect x="28" y="38" width="64" height="16" rx="4" fill="url(#crossGoldGrad)" stroke="#fff3c4" stroke-width="1.2" />
+            <line x1="60" y1="22" x2="60" y2="98" stroke="#fffbe6" stroke-width="2" opacity="0.65" />
+            <line x1="32" y1="46" x2="88" y2="46" stroke="#fffbe6" stroke-width="2" opacity="0.65" />
+          </svg>
+        </div>
+      </div>
+
+      <p class="text-xs uppercase tracking-[0.25em] text-amber-300/90 font-semibold mb-2">
+        Uygulama Başlatılıyor • 3D Tarih Atlası
+      </p>
+      <h1 class="text-2xl sm:text-3xl font-bold text-white leading-tight mb-2">
+        7 Ekümenik Konsil
+      </h1>
+      <p class="text-sm text-purple-200/85 mb-6">
+        Hıristiyanlık Tarihi, İnanç Metinleri &amp; Konsiller Yolculuğu
+      </p>
+
+      <div class="w-full h-2.5 rounded-full bg-slate-900/90 border border-amber-400/25 overflow-hidden mb-5">
+        <div id="splash-progress-bar" class="h-full w-0 rounded-full bg-gradient-to-r from-amber-500 via-amber-300 to-purple-400 transition-all duration-100"></div>
+      </div>
+
+      <div class="flex items-center justify-between gap-3 text-xs text-slate-300">
+        <span id="splash-status-label">Haç sembolü açılıyor, birkaç saniye sonra uygulamaya geçiliyor...</span>
+        <button id="skip-splash-btn" type="button" class="px-3 py-1.5 rounded-lg bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 border border-amber-300/35 font-semibold cursor-pointer">
+          Hemen Gir →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP NAVIGATION / HUD BAR -->
+  <header class="sticky top-0 z-40 panel-3d border-b border-amber-400/25">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <button
+          id="hamburger-btn"
+          type="button"
+          aria-label="Menüyü ve Kavram Haritasını Aç"
+          class="btn-3d w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500/25 to-purple-600/30 border border-amber-300/45 flex flex-col items-center justify-center gap-1.5 text-amber-200 cursor-pointer"
+        >
+          <span class="w-5 h-0.5 bg-amber-200 rounded-full"></span>
+          <span class="w-5 h-0.5 bg-amber-200 rounded-full"></span>
+          <span class="w-5 h-0.5 bg-amber-200 rounded-full"></span>
+        </button>
+
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-amber-300 text-lg">✝</span>
+            <span class="font-display font-bold text-sm sm:text-lg tracking-wide text-white">
+              7 Ekümenik Konsil Yolculuğu
+            </span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slate-300/85 hidden sm:block">
+            325–787 Ekümenik Konsiller • Tarih Atlası &amp; 3D Bilgi Oyunu
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-4 flex-wrap">
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-2xl bg-slate-950/75 border border-amber-400/25" title="3 Haç Hakkı">
+          <span class="text-[11px] uppercase tracking-wider text-amber-200/90 font-semibold hidden md:inline">
+            Hak:
+          </span>
+          <div id="cross-lives-container" class="flex items-center gap-1.5"></div>
+        </div>
+
+        <div class="px-3 py-1.5 rounded-2xl bg-slate-950/75 border border-purple-400/30 flex items-center gap-2">
+          <span class="text-[11px] uppercase tracking-wider text-purple-200/80 font-semibold">Puan:</span>
+          <span id="hud-score" class="font-extrabold text-amber-300 text-sm sm:text-base">0</span>
+        </div>
+
+        <button
+          id="open-report-btn"
+          type="button"
+          class="btn-3d px-3 py-2 rounded-xl bg-gradient-to-r from-amber-500/85 to-amber-600/85 text-slate-950 font-bold text-xs sm:text-sm cursor-pointer"
+        >
+          Yolculuk Karnesi
+        </button>
+
+        <button
+          id="sound-toggle-btn"
+          type="button"
+          aria-label="Sesleri Aç veya Kapat"
+          class="btn-3d w-10 h-10 rounded-xl bg-slate-900/90 border border-slate-700 hover:border-amber-400/50 flex items-center justify-center text-amber-200 cursor-pointer"
+          title="Ses Efektleri Aç/Kapat"
+        >
+          🔊
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT WORKSPACE -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 space-y-6">
+
+    <!-- Historical Timeline Banner -->
+    <section class="panel-3d rounded-3xl p-4 sm:p-5">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-4">
+        <div>
+          <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/30">
+            4. Yüzyıldan Orta Çağ'a Tarih &amp; Konsil Hattı
+          </span>
+          <h2 class="text-lg sm:text-2xl font-bold text-white mt-1.5">
+            Ekümenik Konsiller ve Hıristiyanlık Tarihi Haritası
+          </h2>
+        </div>
+        <div class="flex items-center gap-2 text-xs flex-wrap">
+          <span class="px-2.5 py-1 rounded-lg bg-amber-500/20 border border-amber-400/40 text-amber-200 font-medium">
+            ● Batı / Roma Hattı
+          </span>
+          <span class="px-2.5 py-1 rounded-lg bg-purple-500/20 border border-purple-400/40 text-purple-200 font-medium">
+            ● Doğu / Konstantinopolis &amp; Anadolu Hattı
+          </span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 font-medium">
+            ✓ Tamamlanan Konsil
+          </span>
+        </div>
+      </div>
+
+      <div class="timeline-track rounded-2xl p-3 overflow-x-auto">
+        <div class="min-w-[740px] flex items-center justify-between gap-2 text-[11px] sm:text-xs">
+          <button type="button" onclick="focusCouncil(1)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-amber-500/25 border border-amber-400/35 text-amber-200 font-semibold cursor-pointer">
+            325 • I. İznik
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(2)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-purple-500/25 border border-purple-400/35 text-purple-200 font-semibold cursor-pointer">
+            381 • I. İstanbul
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(3)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-purple-500/25 border border-purple-400/35 text-purple-200 font-semibold cursor-pointer">
+            431 • Efes
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(4)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-purple-500/25 border border-purple-400/35 text-purple-200 font-semibold cursor-pointer">
+            451 • Kadıköy
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(5)" class="px-2.5 py-1.5 rounded-xl bg-fuchsia-950/60 hover:bg-fuchsia-900/70 border border-fuchsia-400/30 text-fuchsia-200 cursor-pointer">
+            553 • II. İstanbul
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(6)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-purple-500/25 border border-purple-400/35 text-purple-200 font-semibold cursor-pointer">
+            680–681 • III. İstanbul
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <button type="button" onclick="focusCouncil(7)" class="px-2.5 py-1.5 rounded-xl bg-slate-950/75 hover:bg-amber-500/25 border border-amber-400/45 text-amber-300 font-bold cursor-pointer">
+            787 • II. İznik
+          </button>
+          <span class="text-amber-300/60">──▶</span>
+          <span class="px-2.5 py-1.5 rounded-xl bg-slate-900/80 border border-slate-600/40 text-slate-300">
+            1054 • Büyük Skizma
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3D HISTORICAL ATLAS & MISSION STAGE -->
+    <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
+
+      <section class="xl:col-span-8 panel-3d rounded-3xl p-4 sm:p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-base sm:text-xl font-bold text-amber-200">
+              3D Tarihî Merkezler Haritası
+            </h3>
+            <p class="text-xs text-slate-300">
+              Soruları bildikçe konsiller aşama aşama açılır. Kilidi açık konsile tıklayarak metni ve soruları inceleyin.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              id="open-concept-map-quick-btn"
+              type="button"
+              class="btn-3d px-3 py-1.5 rounded-xl bg-purple-600/35 hover:bg-purple-600/50 border border-purple-300/40 text-purple-100 text-xs font-semibold cursor-pointer"
+            >
+              🕸️ Kavram Haritası
+            </button>
+            <button
+              id="open-notes-quick-btn"
+              type="button"
+              class="btn-3d px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-300/40 text-amber-200 text-xs font-semibold cursor-pointer"
+            >
+              📖 Detaylı Notlar
+            </button>
+          </div>
+        </div>
+
+        <div class="relative w-full h-[390px] sm:h-[460px] rounded-2xl overflow-hidden border border-amber-400/30 bg-[#080d18] shadow-inner">
+          <svg viewBox="0 0 1000 540" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="seaGradient3D" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0b172a" />
+                <stop offset="50%" stop-color="#11223d" />
+                <stop offset="100%" stop-color="#091221" />
+              </linearGradient>
+              <linearGradient id="westGoldLand" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#9e6d24" />
+                <stop offset="100%" stop-color="#6e4812" />
+              </linearGradient>
+              <linearGradient id="eastPurpleLand" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#7a459e" />
+                <stop offset="100%" stop-color="#492466" />
+              </linearGradient>
+              <filter id="softGlow3D" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+              </filter>
+            </defs>
+
+            <rect width="1000" height="540" fill="url(#seaGradient3D)" />
+
+            <g stroke="rgba(240, 190, 91, 0.08)" stroke-width="1" stroke-dasharray="4 6">
+              <line x1="0" y1="135" x2="1000" y2="135" />
+              <line x1="0" y1="270" x2="1000" y2="270" />
+              <line x1="0" y1="405" x2="1000" y2="405" />
+              <line x1="250" y1="0" x2="250" y2="540" />
+              <line x1="500" y1="0" x2="500" y2="540" />
+              <line x1="750" y1="0" x2="750" y2="540" />
+            </g>
+
+            <path
+              d="M 40 40 L 310 40 L 345 125 L 395 165 L 430 220 L 395 245 L 365 190 L 315 165 L 250 225 L 150 250 L 60 220 Z"
+              fill="url(#westGoldLand)"
+              stroke="#f0be5b"
+              stroke-width="2"
+              opacity="0.88"
+            />
+            <path
+              d="M 45 360 L 210 345 L 330 390 L 310 450 L 120 470 L 45 430 Z"
+              fill="url(#westGoldLand)"
+              stroke="#f0be5b"
+              stroke-width="1.8"
+              opacity="0.76"
+            />
+
+            <path
+              d="M 420 110 L 560 95 L 780 90 L 950 135 L 955 310 L 840 350 L 795 450 L 735 450 L 725 365 L 615 345 L 520 355 L 450 285 L 485 215 L 445 165 Z"
+              fill="url(#eastPurpleLand)"
+              stroke="#c99cf5"
+              stroke-width="2.2"
+              opacity="0.9"
+            />
+            <path
+              d="M 630 395 L 725 395 L 745 510 L 620 510 Z"
+              fill="url(#eastPurpleLand)"
+              stroke="#c99cf5"
+              stroke-width="1.8"
+              opacity="0.82"
+            />
+
+            <path
+              d="M 605 185 Q 585 165 568 158 Q 525 225 512 252 Q 560 205 572 162 Q 585 160 592 152 Q 608 180 612 192"
+              fill="none"
+              stroke="#f0be5b"
+              stroke-width="2.2"
+              stroke-dasharray="5 5"
+              filter="url(#softGlow3D)"
+              opacity="0.85"
+            />
+
+            <text x="225" y="140" fill="#ffe7ab" font-size="18" font-family="Cinzel, serif" font-weight="700" opacity="0.9">Roma</text>
+            <text x="548" y="135" fill="#f3dcff" font-size="17" font-family="Cinzel, serif" font-weight="700" opacity="0.95">Konstantinopolis</text>
+            <text x="635" y="218" fill="#ffe7ab" font-size="14" font-family="Cinzel, serif" font-weight="600" opacity="0.9">İznik</text>
+            <text x="458" y="275" fill="#f3dcff" font-size="14" font-family="Cinzel, serif" font-weight="600" opacity="0.88">Efes</text>
+            <text x="795" y="285" fill="#f3dcff" font-size="15" font-family="Cinzel, serif" font-weight="600" opacity="0.88">Antakya</text>
+            <text x="625" y="425" fill="#f3dcff" font-size="15" font-family="Cinzel, serif" font-weight="600" opacity="0.88">İskenderiye</text>
+            <text x="772" y="372" fill="#f3dcff" font-size="15" font-family="Cinzel, serif" font-weight="600" opacity="0.88">Kudüs</text>
+            <text x="640" y="62" fill="rgba(195,218,255,0.45)" font-size="13" letter-spacing="5" font-family="Inter, sans-serif">KARADENİZ</text>
+            <text x="360" y="340" fill="rgba(195,218,255,0.42)" font-size="13" letter-spacing="4" font-family="Inter, sans-serif">AKDENİZ</text>
+          </svg>
+
+          <div id="map-pins-overlay" class="absolute inset-0"></div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2" id="council-quick-pills"></div>
+      </section>
+
+      <section id="active-station-panel" class="xl:col-span-4 panel-3d rounded-3xl p-4 sm:p-5 space-y-4">
+        <div class="flex items-center justify-between border-b border-amber-400/20 pb-3">
+          <div>
+            <span id="station-badge" class="text-[11px] font-bold uppercase tracking-widest text-amber-300">
+              1. Ekümenik Konsil
+            </span>
+            <h3 id="station-title" class="text-lg sm:text-xl font-bold text-white mt-0.5">
+              I. İznik Konsili (325)
+            </h3>
+          </div>
+          <span id="station-points-pill" class="px-2.5 py-1 rounded-xl bg-amber-400/15 border border-amber-300/35 text-amber-200 text-xs font-bold">
+            +10 Puan / Soru
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2 p-1 rounded-2xl bg-slate-950/75 border border-slate-800">
+          <button
+            id="mode-brief-btn"
+            type="button"
+            class="py-2 px-3 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 cursor-pointer transition"
+          >
+            📜 Konsil Metni
+          </button>
+          <button
+            id="mode-quiz-btn"
+            type="button"
+            class="py-2 px-3 rounded-xl text-xs font-bold text-slate-300 hover:text-white cursor-pointer transition"
+          >
+            ⚔️ Soruları Yanıtla
+          </button>
+        </div>
+
+        <div id="station-brief-view" class="space-y-3 text-xs sm:text-sm leading-relaxed text-slate-200"></div>
+        <div id="station-quiz-view" class="hidden space-y-3"></div>
+      </section>
+    </div>
+
+    <!-- 3D GRAND FINALE SECTION -->
+    <section id="grand-finale-section" class="hidden panel-3d rounded-3xl p-6 sm:p-8 border-2 border-amber-300/60 relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-amber-500/15 via-purple-600/15 to-emerald-500/15 pointer-events-none"></div>
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-4 finale-3d-cube-wrap">
+          <div class="finale-3d-monument" aria-hidden="true">
+            <div class="monument-face face-front">
+              <span class="text-3xl text-amber-200">✝</span>
+              <span class="text-[10px] font-bold tracking-widest text-amber-300 mt-1">325 İZNİK</span>
+            </div>
+            <div class="monument-face face-back">
+              <span class="text-3xl text-purple-200">✝</span>
+              <span class="text-[10px] font-bold tracking-widest text-purple-200 mt-1">787 II. İZNİK</span>
+            </div>
+            <div class="monument-face face-right">
+              <span class="text-2xl text-amber-200">ΑΩ</span>
+              <span class="text-[10px] font-bold tracking-widest text-amber-200 mt-1">TESLİS</span>
+            </div>
+            <div class="monument-face face-left">
+              <span class="text-2xl text-emerald-200">7/7</span>
+              <span class="text-[10px] font-bold tracking-widest text-emerald-200 mt-1">KONSİL</span>
+            </div>
+            <div class="monument-face face-top">
+              <span class="text-2xl text-amber-100">✦</span>
+            </div>
+            <div class="monument-face face-bottom">
+              <span class="text-2xl text-purple-200">✦</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-300/45 text-emerald-200 text-xs font-bold uppercase tracking-wider">
+            Büyük 3D Final Sahnesi • Tüm 7 Ekümenik Konsil Tamamlandı!
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white">
+            İznik'ten II. İznik'e İnanç ve Tarih Sentezi Tamamlandı
+          </h2>
+          <p class="text-sm text-slate-200 leading-relaxed">
+            325 I. İznik Konsili'nden 787 II. İznik Konsili'ne uzanan tüm ekümenik konsil aşamalarını başarıyla tamamladınız. Doğu ve Batı kilise tarihinin temel itikadi ve disipliner dönüm noktaları üç boyutlu anıt sahnesinde bir araya geldi!
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button type="button" onclick="openModal('report')" class="btn-3d px-4 py-2.5 rounded-xl bg-amber-400 text-slate-950 font-bold text-sm cursor-pointer">
+              Yolculuk Karnesini İncele
+            </button>
+            <button type="button" onclick="resetFullJourney()" class="btn-3d px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-semibold text-sm cursor-pointer">
+              Yolculuğu Yeniden Başlat
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- HAMBURGER DRAWER / MODAL -->
+  <div id="menu-drawer-backdrop" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex justify-start">
+    <aside id="menu-drawer-panel" class="w-full max-w-4xl h-full bg-[#0d1220] border-r border-amber-400/35 flex flex-col shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-amber-400/25 bg-slate-950/80 flex items-center justify-between gap-3">
+        <div>
+          <span class="text-[11px] uppercase tracking-widest text-amber-300 font-bold">Üç Çizgi Rehberi</span>
+          <h2 class="text-lg sm:text-xl font-bold text-white">Konsil Atlası, Notlar, Kavram Haritası &amp; Kaynaklar</h2>
+        </div>
+        <button
+          id="close-menu-btn"
+          type="button"
+          class="btn-3d px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-100 text-xs sm:text-sm font-bold cursor-pointer"
+        >
+          ✕ Kapat
+        </button>
+      </div>
+
+      <div class="px-4 py-3 bg-slate-900/70 border-b border-slate-800 flex gap-2 overflow-x-auto">
+        <button data-menu-tab="map" type="button" class="menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer">
+          🗺️ Konsül Haritası
+        </button>
+        <button data-menu-tab="content" type="button" class="menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer">
+          📜 Konsül İçeriği &amp; Detaylı Notlar
+        </button>
+        <button data-menu-tab="concept" type="button" class="menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer">
+          🕸️ Kavram Haritası
+        </button>
+        <button data-menu-tab="info" type="button" class="menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer">
+          📚 Bilgi &amp; Kaynak
+        </button>
+        <button data-menu-tab="contact" type="button" class="menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer">
+          ✉️ İletişim
+        </button>
+      </div>
+
+      <div id="menu-drawer-body" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-5"></div>
+    </aside>
+  </div>
+
+  <!-- YOLCULUK KARNESİ MODAL -->
+  <div id="report-modal-backdrop" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="report-modal-card" class="max-w-3xl w-full max-h-[90vh] overflow-y-auto panel-3d rounded-3xl p-6 space-y-5"></div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BAR -->
+  <div id="toast-banner" class="fixed bottom-5 right-5 z-[60] hidden max-w-sm px-4 py-3 rounded-2xl panel-3d border border-amber-300/50 text-xs sm:text-sm font-medium text-white shadow-2xl"></div>
+
+  <script>
+    const COUNCILS_DATA = [
+      {
+        id: 1,
+        orderLabel: "1. Ekümenik Konsil",
+        name: "I. İznik Konsili",
+        year: "MS 325",
+        location: "İznik (Nicaea)",
+        emperor: "İmparator I. Konstantin",
+        pope: "Roma / Batı & Doğu Piskoposları",
+        regionType: "west",
+        mapPos: { x: 63.5, y: 39.5 },
+        symbol: "✝",
+        titleShort: "Homoousios, Logos & Arius İhtilafı",
+        summary: "Milano Fermanı ile yasak inanç olmaktan çıkan Hıristiyanlıkta Arius ihtilafını çözmek üzere toplanan ilk genel konsildir; Oğul'un (Logos/Kelam) Baba ile eşit/aynı özden olduğu vurgulanmıştır.",
+        detailedNotes: {
+          arkaPlan: "313 Milano Fermanı öncesinde Hıristiyanlık Roma'da gayriresmi/yasak konumdaydı (Mitraizm halk tabanına çok inmemişti, Julianus gibi istisnalar vardı). Erken dönemde Yeni Ahit, Apostolik Babalar, Apolojistler ve Kilise Babaları metinleri oluşmuş; Yunanca teolojik dil öne çıkmıştır.",
+          tartisma: "Arius, Baba ve Oğul'un (Logos / Kelam) eşit olmadığını, Oğul'un yaratılış ilkesi/yaratılmış bir konumda olduğunu savunurken; konsilde Baba-Oğul eşitliği ve 'aynı özden' (Homoousios) anlayışı kabul edilmiştir.",
+          kararlar: "İznik İman Kuralı (Kredo) ve disiplin esasları benimsenmiş; Teslis'te 3 şahıs (Baba-Oğul-Kutsal Ruh) çerçevesinin temeli atılmıştır."
+        },
+        questions: [
+          {
+            q: "325 I. İznik Konsili'nde Oğul'un Baba ile 'aynı özden' olduğunu ifade eden temel Yunanca kavram nedir?",
+            options: ["Homoousios", "Monotelitizm", "Proskynesis", "Adoptianizm"],
+            answer: 0,
+            explain: "İznik İman Kuralı'nda Oğul'un Baba ile aynı cevher/özden olduğunu belirtmek için 'Homoousios' kavramı kullanılmıştır."
+          },
+          {
+            q: "I. İznik Konsili hangi ihtilafı ve hangi din adamının görüşlerini ele almak üzere toplanmıştır?",
+            options: ["Montanizm ve Montanus", "Arius ihtilafı ve Arius", "İkonoklazm ve III. Leon", "Donatizm ve Donat"],
+            answer: 1,
+            explain: "Konsil, Arius'un Baba-Oğul eşitliğine ve Oğul'un (Logos/Kelam) statüsüne dair görüşleri üzerine toplanmıştır."
+          },
+          {
+            q: "I. İznik Konsili'nin toplanmasında siyasi/dinî zemin oluşturan ve Hıristiyanlığa serbestlik tanıyan ferman hangisidir?",
+            options: ["Worms Konkordatosu (1122)", "Milano Fermanı (313)", "Nantes Fermanı (1598)", "Augsburg Barışı (1555)"],
+            answer: 1,
+            explain: "313 Milano Fermanı ile Hıristiyanlık yasak inanç olmaktan çıkmış, 325 İznik Konsili ise ilk genel konsil olarak toplanmıştır."
+          }
+        ]
+      },
+      {
+        id: 2,
+        orderLabel: "2. Ekümenik Konsil",
+        name: "I. İstanbul Konsili",
+        year: "MS 381",
+        location: "Konstantinopolis (İstanbul)",
+        emperor: "İmparator I. Theodosius",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "east",
+        mapPos: { x: 56.5, y: 27.5 },
+        symbol: "🕊️",
+        titleShort: "Kutsal Ruh'un İlahiliği & Teslis",
+        summary: "381 yılında toplanan ikinci konsilde Kutsal Ruh'un ilahiliğini kabul ederek Teslis doktrinini pekiştirmiş; Hıristiyanlığın devletin resmî dini haline geldiği süreçle bütünleşmiştir.",
+        detailedNotes: {
+          arkaPlan: "İznik Konsili sonrası İsa'nın tabiatı tartışmaları sürerken, Kutsal Ruh'un konumu ve Teslis'in üç şahsı (Baba-Oğul-Kutsal Ruh) merkezi mesele haline gelmiştir.",
+          tartisma: "381 I. İstanbul Konsili'nde Kutsal Ruh'un tanrılığı/ilahiliği açıkça kabul edilmiştir.",
+          kararlar: "Kutsal Ruh'un ilahiliğinin onaylanmasıyla Teslis formülü yerleşmiş ve Konstantinopolis'in kilise hiyerarşisindeki yeri güçlenmiştir."
+        },
+        questions: [
+          {
+            q: "381 I. İstanbul Konsili'nde hangi unsurun tanrılığı/ilahiliği kabul edilerek Teslis doktrini tamamlanmıştır?",
+            options: ["Kutsal Ruh'un", "Aziz Petrus'un", "İkonaların", "Roma Senatosu'nun"],
+            answer: 0,
+            explain: "I. İstanbul Konsili (381), Kutsal Ruh'un ilahiliğini kabul etmiştir."
+          },
+          {
+            q: "I. İstanbul Konsili hangi imparatorun döneminde toplanmıştır?",
+            options: ["I. Theodosius", "IV. Konstantinos", "İmparatoriçe İrene", "Markianos"],
+            answer: 0,
+            explain: "381 I. İstanbul Konsili İmparator I. Theodosius döneminde toplanmıştır."
+          },
+          {
+            q: "Hıristiyanlık tarihinde hangi konsil Kutsal Ruh'a dair kararlarıyla Teslis formülünün şekillenmesinde belirleyici olmuştur?",
+            options: ["I. İstanbul Konsili (381)", "Konstans Konsili (1414)", "Viyana Konsili (1311)", "I. Latran Konsili (1123)"],
+            answer: 0,
+            explain: "381 I. İstanbul Konsili Kutsal Ruh'un ilahiliğini onaylayarak Teslis anlayışını pekiştirmiştir."
+          }
+        ]
+      },
+      {
+        id: 3,
+        orderLabel: "3. Ekümenik Konsil",
+        name: "Efes Konsili",
+        year: "MS 431",
+        location: "Efes (Anadolu)",
+        emperor: "İmparator II. Theodosius",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "east",
+        mapPos: { x: 47.5, y: 54.0 },
+        symbol: "🌿",
+        titleShort: "Theotokos & Nestorius Tartışması",
+        summary: "Nestorius'un 'Theotokos' (Tanrı Doğuran) ifadesine karşı çıkışı etrafında toplanmış; Meryem'in 'Theotokos' olduğu kabul edilerek Nestorius kaybeden taraf olmuştur.",
+        detailedNotes: {
+          arkaPlan: "V. yüzyılda İsa Mesih'teki ilahî ve insanî yönlerin birliği ile Meryem'e verilecek unvan şiddetli tartışmalara yol açmıştır.",
+          tartisma: "Nestorius, Meryem'in yalnızca insan doğurduğunu/Mesih doğurduğunu ('Kristotokos' / 'Anthropotokos') savunarak 'Tanrı doğuran' ifadesine karşı gelmiş; doğan bebeğin insan olduğu, sonradan tanrılığın ona indiği yaklaşımını öne sürmüştür.",
+          kararlar: "Efes Konsili'nde Meryem için 'Theotokos' unvanı benimsenmiş ve Nestorius'un görüşü mahkûm edilmiştir."
+        },
+        questions: [
+          {
+            q: "431 Efes Konsili'nde Hz. Meryem için hangi unvan kabul edilmiştir?",
+            options: ["Theotokos (Tanrı Annesi / Tanrı Doğuran)", "Pontifex Maximus", "Basileus", "Patriark"],
+            answer: 0,
+            explain: "Efes Konsili (431) Nestorius'a karşı toplanmış ve Meryem'in 'Theotokos' olduğunu kararlaştırmıştır."
+          },
+          {
+            q: "Efes Konsili'nde görüşleri reddedilerek mahkûm edilen din adamı kimdir?",
+            options: ["Nestorius", "Arius", "Eutykhes", "Photius"],
+            answer: 0,
+            explain: "431 Efes Konsili Nestorius'un görüşlerini mahkûm etmiştir."
+          },
+          {
+            q: "Nestorius, Meryem'e 'Tanrı doğuran' (Theotokos) denmesine karşı çıkarken hangi yaklaşımı savunmuştur?",
+            options: ["İnsan/Mesih doğuran yaklaşımı (Kristotokos / Anthropotokos)", "İkonaların yıkılması", "Paskalya'nın kaldırılması", "Papa'nın yanılmazlığı"],
+            answer: 0,
+            explain: "Nestorius Meryem'in yalnızca insan/Mesih doğurduğunu savunmuş, konsil ise Theotokos kararını vermiştir."
+          }
+        ]
+      },
+      {
+        id: 4,
+        orderLabel: "4. Ekümenik Konsil",
+        name: "Kadıköy Konsili",
+        year: "MS 451",
+        location: "Kadıköy (Kalkedon)",
+        emperor: "İmparator Markianos",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "east",
+        mapPos: { x: 58.2, y: 31.8 },
+        symbol: "⚖️",
+        titleShort: "Tek Şahısta İki Tabiat (%100 İnsan / %100 Tanrı)",
+        summary: "İsa Mesih'in başından beri ilahî ve insanî iki tabiata sahip olduğunu (aynı anda %100 insan ve %100 Tanrı) kabul eden konsildir; Doğulu bazı kiliselerin (Süryani, Ermeni, Etiyopya, Eritre vb.) ayrılığına zemin hazırlamıştır.",
+        detailedNotes: {
+          arkaPlan: "Efes sonrası tabiat tartışmalarında Monofizit (tek tabiat) ve Diofizit (iki tabiat) yaklaşımlar karşı karşıya gelmiştir.",
+          tartisma: "Kadıköy Konsili, Mesih'in başından beri iki tabiata sahip olduğunu ve aynı anda %100 insan ve %100 Tanrı olduğunu ilan etmiştir.",
+          kararlar: "İki tabiat (Diofizit) formülü kabul edilmiş; Monofizit çizgide kalan Süryani, Ermeni, Etiyopya ve Eritre gibi kiliselerle ayrışma derinleşmiştir."
+        },
+        questions: [
+          {
+            q: "451 Kadıköy Konsili İsa Mesih hakkında hangi doktrini kabul etmiştir?",
+            options: ["İki tabiat: aynı anda %100 insan ve %100 Tanrı", "Yalnızca tek bir irade", "İkonaların yıkılması", "Papa'nın yanılmazlığı"],
+            answer: 0,
+            explain: "Kadıköy Konsili (451) İsa Mesih'te ilahî ve insanî iki tabiatın varlığını kabul etmiştir."
+          },
+          {
+            q: "Kadıköy Konsili sonrası Doğulu kiliselerle yaşanan ayrışmada hangi topluluklar öne çıkar?",
+            options: ["Süryani, Ermeni, Etiyopya, Eritre vb.", "Anglikanlar ve Kalvinistler", "Hussitler ve Waldensiler", "Kvekerler ve Mennonitler"],
+            answer: 0,
+            explain: "Kadıköy kararları sonrasında Süryani, Ermeni, Etiyopya ve Eritre gibi kiliselerle ayrı bir çizgi oluşmuştur."
+          },
+          {
+            q: "Kadıköy Konsili hangi yılda toplanmıştır?",
+            options: ["MS 451", "MS 325", "MS 680", "MS 787"],
+            answer: 0,
+            explain: "Dördüncü genel konsil olan Kadıköy Konsili MS 451 yılında toplanmıştır."
+          }
+        ]
+      },
+      {
+        id: 5,
+        orderLabel: "5. Ekümenik Konsil",
+        name: "II. İstanbul Konsili",
+        year: "MS 553",
+        location: "Konstantinopolis (İstanbul)",
+        emperor: "İmparator I. Justinianus",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "east",
+        mapPos: { x: 54.0, y: 24.5 },
+        symbol: "📜",
+        titleShort: "Justinianus Dönemi & 'Üç Konu'",
+        summary: "İmparator I. Justinianus döneminde toplanan beşinci genel konsildir; Nesturi eğilimlerle ilişkilendirilen 'Üç Konu' (Theodore, Theodoret ve İbas'ın ilgili metinleri) mahkûm edilmiştir.",
+        detailedNotes: {
+          arkaPlan: "Justinianus döneminde imparatorluk birliğini dini açıdan pekiştirme ve Kadıköy sonrası tabiat gerilimlerini yatıştırma çabaları sürdürülmüştür.",
+          tartisma: "553 II. İstanbul Konsili'nde 'Üç Konu' (Theodore, Theodoret ve İbas'ın tartışmalı metinleri) ele alınmıştır.",
+          kararlar: "Söz konusu 'Üç Konu' mahkûm edilmiş ve Kadıköy'ün iki tabiat çerçevesi korunmuştur."
+        },
+        questions: [
+          {
+            q: "553 II. İstanbul Konsili hangi imparator tarafından toplanmıştır?",
+            options: ["I. Justinianus", "I. Konstantin", "III. Leon", "II. Theodosius"],
+            answer: 0,
+            explain: "II. İstanbul Konsili MS 553'te İmparator I. Justinianus tarafından toplanmıştır."
+          },
+          {
+            q: "II. İstanbul Konsili'nde mahkûm edilen 'Üç Konu' kimlerin şahsiyeti/yazılarıyla ilgilidir?",
+            options: ["Theodore, Theodoret ve Urfalı İbas", "Arius, Makedonios ve Nestorius", "Luther, Calvin ve Zwingli", "Benedict, Francis ve Dominic"],
+            answer: 0,
+            explain: "Konsil, Theodore, Theodoret ve İbas'a dair 'Üç Konu'yu mahkûm etmiştir."
+          },
+          {
+            q: "II. İstanbul Konsili kaçıncı ekümenik konsildir?",
+            options: ["5. Ekümenik Konsil", "1. Ekümenik Konsil", "3. Ekümenik Konsil", "7. Ekümenik Konsil"],
+            answer: 0,
+            explain: "553 II. İstanbul Konsili beşinci ekümenik konsildir."
+          }
+        ]
+      },
+      {
+        id: 6,
+        orderLabel: "6. Ekümenik Konsil",
+        name: "III. İstanbul Konsili",
+        year: "MS 680–681",
+        location: "Konstantinopolis (İstanbul)",
+        emperor: "İmparator IV. Konstantinos",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "east",
+        mapPos: { x: 59.5, y: 23.0 },
+        symbol: "⚡",
+        titleShort: "Monotelitizm Reddi & İrade-Fiiliyat",
+        summary: "İsa Mesih'te tek irade savunan Monotelitizm hareketinin yasaklandığı/reddedildiği altıncı ekümenik konsildir.",
+        detailedNotes: {
+          arkaPlan: "Tabiat tartışmalarının ardından İsa'daki irade ve fiiliyat tartışmaları gündeme gelmiş, Monotelitizm (tek irade) anlayışı öne çıkmıştır.",
+          tartisma: "680–681 III. İstanbul Konsili'nde irade ve fiiliyat meselesi görüşülmüştür.",
+          kararlar: "Monotelitizm reddedilmiş/yasaklanmış ve İsa'nın iki tabiatına uygun irade anlayışı teyit edilmiştir."
+        },
+        questions: [
+          {
+            q: "680–681 III. İstanbul Konsili hangi görüşü reddetmiş/yasaklamıştır?",
+            options: ["Monotelitizm (tek irade)", "Aryanizm", "Pelagianizm", "Şamanizm"],
+            answer: 0,
+            explain: "III. İstanbul Konsili Monotelitizmi reddetmiştir."
+          },
+          {
+            q: "III. İstanbul Konsili hangi imparator tarafından toplanmıştır?",
+            options: ["IV. Konstantinos", "I. Theodosius", "I. Basile", "Markianos"],
+            answer: 0,
+            explain: "680–681 konsili İmparator IV. Konstantinos tarafından toplanmıştır."
+          },
+          {
+            q: "III. İstanbul Konsili kaçıncı ekümenik konsildir?",
+            options: ["6. Ekümenik Konsil", "2. Ekümenik Konsil", "4. Ekümenik Konsil", "7. Ekümenik Konsil"],
+            answer: 0,
+            explain: "680–681 III. İstanbul Konsili altıncı ekümenik konsildir."
+          }
+        ]
+      },
+      {
+        id: 7,
+        orderLabel: "7. Ekümenik Konsil",
+        name: "II. İznik Konsili",
+        year: "MS 787",
+        location: "İznik (Nicaea)",
+        emperor: "İmparatoriçe İrene",
+        pope: "Doğu & Batı Kilise Temsilcileri",
+        regionType: "west",
+        mapPos: { x: 65.5, y: 45.0 },
+        symbol: "🖼️",
+        titleShort: "İkonoklazm Krizi & İkonalara Tazim",
+        summary: "İkonoklazm sürecinin ardından 787'de toplanarak ikonalara tazim/saygı gösterilmesinin meşruiyetini onaylayan yedinci genel konsildir.",
+        detailedNotes: {
+          arkaPlan: "İkonoklazm (tasvir kırıcılık) tartışmalarında kutsal resim ve ikonaların kilisedeki yeri sert biçimde sorgulanmıştır.",
+          tartisma: "787 II. İznik Konsili'nde ikonalara tapınma değil, saygı/tazim gösterilmesinin sınırları ve meşruiyeti ele alınmıştır.",
+          kararlar: "İkonalara tazim uygulanması onaylanmış; daha sonraki 1054 Büyük Skizma (Doğu-Batı ayrılığı) ve 1517 Reformasyon / II. Vatikan Konsili süreçlerine giden tarihsel hat şekillenmiştir."
+        },
+        questions: [
+          {
+            q: "787 II. İznik Konsili ikonalar konusunda hangi kararı almıştır?",
+            options: ["İkonalara tazim/saygı gösterilmesini onaylamıştır", "Tüm tasvirlerin yok edilmesini emretmiştir", "Sadece Latinceyi onaylamıştır", "Konsilleri lağvetmiştir"],
+            answer: 0,
+            explain: "II. İznik Konsili (787) ikonalara tazim/saygı gösterilmesinin meşru olduğunu kabul etmiştir."
+          },
+          {
+            q: "II. İznik Konsili hangi yılda toplanmıştır?",
+            options: ["MS 787", "MS 325", "MS 451", "MS 1054"],
+            answer: 0,
+            explain: "Yedinci ekümenik konsil olan II. İznik Konsili MS 787 yılında toplanmıştır."
+          },
+          {
+            q: "Hıristiyanlık tarihinde ilk kaç konsil genel konsil geleneğinin temelini oluşturur?",
+            options: ["İlk 7 konsil", "İlk 2 konsil", "Yalnızca 1. ve 4. konsil", "Hiçbiri"],
+            answer: 0,
+            explain: "325'ten 787'ye kadar olan 7 konsil klasik genel konsil serisini oluşturur."
+          }
+        ]
+      }
+    ];
+
+    const POINTS_PER_QUESTION = 10;
+    const TOTAL_QUESTIONS = COUNCILS_DATA.reduce((acc, c) => acc + c.questions.length, 0);
+    const MAX_SCORE = TOTAL_QUESTIONS * POINTS_PER_QUESTION;
+
+    const appState = {
+      selectedCouncilId: 1,
+      stationMode: "brief",
+      lives: 3,
+      score: 0,
+      answeredCorrectly: {},
+      completedCouncils: {},
+      unlockedCouncils: { 1: true },
+      currentQuestionIndex: 0,
+      lastFeedback: null,
+      soundEnabled: true,
+      activeMenuTab: "map"
+    };
+
+    function isCouncilUnlocked(councilId) {
+      if (councilId === 1) return true;
+      return !!appState.unlockedCouncils[councilId] || !!appState.completedCouncils[councilId - 1];
+    }
+
+    let audioCtx = null;
+
+    function ensureAudioContext() {
+      if (!appState.soundEnabled) return null;
+      if (!audioCtx) {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (AudioContextClass) {
+          audioCtx = new AudioContextClass();
+        }
+      }
+      if (audioCtx && audioCtx.state === "suspended") {
+        audioCtx.resume().catch(() => {});
+      }
+      return audioCtx;
+    }
+
+    function playTone(freq, duration, type = "sine", delay = 0, gainVal = 0.14) {
+      const ctx = ensureAudioContext();
+      if (!ctx) return;
+
+      const now = ctx.currentTime + delay;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, now);
+
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.exponentialRampToValueAtTime(gainVal, now + 0.02);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + duration + 0.02);
+    }
+
+    function playCorrectSound() {
+      playTone(523.25, 0.16, "triangle", 0, 0.16);
+      playTone(659.25, 0.18, "triangle", 0.09, 0.16);
+      playTone(783.99, 0.28, "sine", 0.18, 0.18);
+    }
+
+    function playWrongSound() {
+      playTone(233.08, 0.22, "sawtooth", 0, 0.12);
+      playTone(174.61, 0.32, "sawtooth", 0.14, 0.12);
+    }
+
+    function playClickSound() {
+      playTone(440, 0.07, "sine", 0, 0.08);
+    }
+
+    function playSplashSound() {
+      playTone(392.0, 0.25, "sine", 0, 0.11);
+      playTone(493.88, 0.28, "sine", 0.14, 0.11);
+      playTone(587.33, 0.4, "triangle", 0.28, 0.13);
+    }
+
+    function playGrandFinaleSound() {
+      const chord = [523.25, 659.25, 783.99, 1046.5];
+      chord.forEach((n, idx) => {
+        playTone(n, 0.55, "triangle", idx * 0.12, 0.15);
+      });
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast-banner");
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      clearTimeout(showToast._timer);
+      showToast._timer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3200);
+    }
+
+    function initSplashScreen() {
+      const splash = document.getElementById("splash-screen");
+      const bar = document.getElementById("splash-progress-bar");
+      const skipBtn = document.getElementById("skip-splash-btn");
+
+      const totalDuration = 3000;
+      const startTime = Date.now();
+      let dismissed = false;
+
+      function dismissSplash() {
+        if (dismissed) return;
+        dismissed = true;
+        splash.classList.add("splash-hide");
+        playSplashSound();
+      }
+
+      skipBtn.addEventListener("click", () => {
+        ensureAudioContext();
+        dismissSplash();
+      });
+
+      const interval = setInterval(() => {
+        const elapsed = Date.now() - startTime;
+        const pct = Math.min(100, Math.round((elapsed / totalDuration) * 100));
+        bar.style.width = `${pct}%`;
+
+        if (elapsed >= totalDuration) {
+          clearInterval(interval);
+          dismissSplash();
+        }
+      }, 50);
+    }
+
+    function renderCrossLives(shakeLostIndex = -1) {
+      const container = document.getElementById("cross-lives-container");
+      const crossSlots = [1, 2, 3];
+
+      container.innerHTML = crossSlots
+        .map((num, idx) => {
+          const isAlive = idx < appState.lives;
+          const shakeClass = idx === shakeLostIndex ? "orb-shake" : "";
+          return `
+            <span
+              class="cross-life-orb ${isAlive ? "active-orb" : "lost-orb"} ${shakeClass}"
+              title="${num}. Haç Hakkı — ${isAlive ? "Aktif" : "Kullanıldı"}"
+              aria-label="${num}. Haç Hakkı"
+            >
+              ✝
+            </span>
+          `;
+        })
+        .join("");
+    }
+
+    function restoreCrossRights() {
+      playClickSound();
+      appState.lives = 3;
+      appState.lastFeedback = {
+        type: "correct",
+        text: "3 haç hakkınız yeniden yenilendi! Sorulara devam edebilirsiniz."
+      };
+      renderCrossLives();
+      renderActiveStation();
+      showToast("✝ 3 haç hakkı yenilendi!");
+    }
+
+    function renderHUD() {
+      document.getElementById("hud-score").textContent = appState.score;
+      renderCrossLives();
+    }
+
+    function renderMapPins() {
+      const overlay = document.getElementById("map-pins-overlay");
+      const pills = document.getElementById("council-quick-pills");
+
+      overlay.innerHTML = COUNCILS_DATA.map((c) => {
+        const unlocked = isCouncilUnlocked(c.id);
+        const isDone = !!appState.completedCouncils[c.id];
+        const isSelected = appState.selectedCouncilId === c.id;
+        const capStyle = !unlocked
+          ? "pin-cap-locked"
+          : isDone
+          ? "pin-cap-completed"
+          : c.regionType === "east"
+          ? "pin-cap-east"
+          : "pin-cap-3d";
+
+        return `
+          <button
+            type="button"
+            onclick="focusCouncil(${c.id})"
+            style="left: ${c.mapPos.x}%; top: ${c.mapPos.y}%;"
+            class="council-pin-3d -translate-x-1/2 -translate-y-1/2 absolute flex flex-col items-center cursor-pointer group focus:outline-none ${!unlocked ? "opacity-75" : ""}"
+            title="${c.name} (${c.year}) - ${unlocked ? c.location : "Kilitli — Önceki konsil sorularını yanıtlayın"}"
+          >
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl ${capStyle} flex items-center justify-center text-lg sm:text-xl font-bold border border-white/40 ${isSelected ? "ring-2 ring-white scale-110" : ""}">
+              ${!unlocked ? "🔒" : isDone ? "✓" : c.symbol}
+            </div>
+            <span class="mt-1 px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-bold bg-slate-950/90 text-white border border-amber-300/35 shadow-lg whitespace-nowrap">
+              ${c.id}. ${c.name.replace(" Konsili", "")} <span class="text-amber-300">${c.year.replace("MS ", "")}</span> ${!unlocked ? "🔒" : ""}
+            </span>
+          </button>
+        `;
+      }).join("");
+
+      pills.innerHTML = COUNCILS_DATA.map((c) => {
+        const unlocked = isCouncilUnlocked(c.id);
+        const isDone = !!appState.completedCouncils[c.id];
+        const isSelected = appState.selectedCouncilId === c.id;
+        return `
+          <button
+            type="button"
+            onclick="focusCouncil(${c.id})"
+            class="btn-3d px-2.5 py-2 rounded-xl text-left border text-xs cursor-pointer ${
+              !unlocked
+                ? "bg-slate-950/75 border-slate-800 text-slate-500"
+                : isSelected
+                ? "bg-amber-400/20 border-amber-300 text-amber-100"
+                : "bg-slate-900/80 border-slate-700/70 text-slate-300 hover:border-amber-400/40"
+            }"
+          >
+            <div class="flex items-center justify-between font-bold">
+              <span>${c.id}. ${c.year.replace("MS ", "")}</span>
+              <span>${!unlocked ? "🔒" : isDone ? "✅" : c.symbol}</span>
+            </div>
+            <div class="truncate text-[10px] opacity-85 mt-0.5">${c.name}</div>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function focusCouncil(id) {
+      if (!isCouncilUnlocked(id)) {
+        playWrongSound();
+        const target = COUNCILS_DATA.find((c) => c.id === id);
+        showToast(`🔒 ${target.name} henüz kilitli! Önceki konsil sorularını yanıtlayarak kilidini açın.`);
+        return;
+      }
+      playClickSound();
+      appState.selectedCouncilId = id;
+      appState.currentQuestionIndex = 0;
+      appState.lastFeedback = null;
+      renderMapPins();
+      renderActiveStation();
+    }
+
+    function setStationMode(mode) {
+      playClickSound();
+      appState.stationMode = mode;
+      appState.lastFeedback = null;
+
+      const briefBtn = document.getElementById("mode-brief-btn");
+      const quizBtn = document.getElementById("mode-quiz-btn");
+      const briefView = document.getElementById("station-brief-view");
+      const quizView = document.getElementById("station-quiz-view");
+
+      if (mode === "brief") {
+        briefBtn.className = "py-2 px-3 rounded-xl text-xs font-bold bg-amber-400 text-slate-950 cursor-pointer transition";
+        quizBtn.className = "py-2 px-3 rounded-xl text-xs font-bold text-slate-300 hover:text-white cursor-pointer transition";
+        briefView.classList.remove("hidden");
+        quizView.classList.add("hidden");
+      } else {
+        quizBtn.className = "py-2 px-3 rounded-xl text-xs font-bold bg-purple-400 text-slate-950 cursor-pointer transition";
+        briefBtn.className = "py-2 px-3 rounded-xl text-xs font-bold text-slate-300 hover:text-white cursor-pointer transition";
+        quizView.classList.remove("hidden");
+        briefView.classList.add("hidden");
+      }
+      renderActiveStation();
+    }
+
+    function renderActiveStation() {
+      const council = COUNCILS_DATA.find((c) => c.id === appState.selectedCouncilId) || COUNCILS_DATA[0];
+      document.getElementById("station-badge").textContent = `${council.orderLabel} • ${council.year}`;
+      document.getElementById("station-title").textContent = `${council.name}`;
+
+      const briefView = document.getElementById("station-brief-view");
+      const quizView = document.getElementById("station-quiz-view");
+
+      briefView.innerHTML = `
+        <div class="p-3 rounded-2xl bg-slate-950/70 border border-amber-400/20 space-y-1.5 text-xs">
+          <div><strong class="text-amber-300">Merkez:</strong> ${council.location}</div>
+          <div><strong class="text-amber-300">İmparator:</strong> ${council.emperor}</div>
+          <div><strong class="text-purple-300">Kilise / Dönem Notu:</strong> ${council.pope}</div>
+        </div>
+        <p class="text-slate-100">${council.summary}</p>
+        <div class="p-3 rounded-2xl bg-purple-950/35 border border-purple-400/25 text-xs space-y-1.5">
+          <div class="font-bold text-purple-200">Öne Çıkan Karar &amp; Teoloji Özeti:</div>
+          <p class="text-slate-200/90">${council.detailedNotes.tartisma}</p>
+        </div>
+        <button
+          type="button"
+          onclick="setStationMode('quiz')"
+          class="btn-3d w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-extrabold text-xs sm:text-sm cursor-pointer"
+        >
+          Bu Konsilin Sorularına Geç (+10 Puan / Soru) →
+        </button>
+      `;
+
+      if (appState.lives <= 0) {
+        quizView.innerHTML = `
+          <div class="p-4 rounded-2xl bg-red-950/45 border border-red-400/40 text-center space-y-3">
+            <div class="text-base font-bold text-red-200">3 Haç Hakkınız Tükendi!</div>
+            <p class="text-xs text-slate-200 leading-relaxed">
+              ✝ simgeleriyle gösterilen 3 hakkınız sona erdi. Haklarınızı yenileyerek yolculuğa devam edebilirsiniz.
+            </p>
+            <button
+              type="button"
+              onclick="restoreCrossRights()"
+              class="btn-3d px-4 py-2 rounded-xl bg-amber-400 text-slate-950 font-bold text-xs cursor-pointer"
+            >
+              ✝ Haç Haklarını Yenile (3/3)
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const qIdx = appState.currentQuestionIndex % council.questions.length;
+      const qObj = council.questions[qIdx];
+      const qKey = `${council.id}-${qIdx}`;
+      const alreadySolved = !!appState.answeredCorrectly[qKey];
+
+      let feedbackHtml = "";
+      if (appState.lastFeedback) {
+        const isGood = appState.lastFeedback.type === "correct";
+        feedbackHtml = `
+          <div class="p-3 rounded-xl text-xs border ${
+            isGood
+              ? "bg-emerald-950/50 border-emerald-400/40 text-emerald-200"
+              : "bg-red-950/50 border-red-400/40 text-red-200"
+          }">
+            ${appState.lastFeedback.text}
+          </div>
+        `;
+      }
+
+      quizView.innerHTML = `
+        <div class="flex items-center justify-between text-xs text-slate-300">
+          <span>Soru <strong>${qIdx + 1}</strong> / ${council.questions.length}</span>
+          <span class="px-2 py-0.5 rounded-md ${alreadySolved ? "bg-emerald-500/20 text-emerald-300" : "bg-amber-500/15 text-amber-200"} font-semibold">
+            ${alreadySolved ? "✓ Yanıtlandı" : "+10 Puan"}
+          </span>
+        </div>
+
+        <p class="font-semibold text-sm text-white leading-snug">
+          ${qObj.q}
+        </p>
+
+        <div class="space-y-2">
+          ${qObj.options
+            .map(
+              (opt, idx) => `
+              <button
+                type="button"
+                onclick="handleAnswerChoice(${council.id}, ${qIdx}, ${idx})"
+                class="btn-3d w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 hover:border-amber-300/60 text-xs sm:text-sm text-slate-100 cursor-pointer transition"
+              >
+                <span class="font-bold text-amber-300 mr-2">${String.fromCharCode(65 + idx)}.</span>
+                ${opt}
+              </button>
+            `
+            )
+            .join("")}
+        </div>
+
+        ${feedbackHtml}
+
+        <div class="flex items-center justify-between pt-1 gap-2">
+          <button
+            type="button"
+            onclick="prevQuestion()"
+            class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 cursor-pointer"
+          >
+            ← Önceki
+          </button>
+          <button
+            type="button"
+            onclick="nextQuestion()"
+            class="px-3 py-1.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-xs text-slate-200 cursor-pointer"
+          >
+            Sonraki Soru →
+          </button>
+        </div>
+      `;
+    }
+
+    function handleAnswerChoice(councilId, qIdx, optionIdx) {
+      if (appState.lives <= 0) {
+        restoreCrossRights();
+        return;
+      }
+
+      const council = COUNCILS_DATA.find((c) => c.id === councilId);
+      const qObj = council.questions[qIdx];
+      const qKey = `${councilId}-${qIdx}`;
+
+      if (optionIdx === qObj.answer) {
+        playCorrectSound();
+        let newlyUnlockedCouncil = null;
+
+        if (!appState.answeredCorrectly[qKey]) {
+          appState.answeredCorrectly[qKey] = true;
+          appState.score += POINTS_PER_QUESTION;
+
+          const nextId = councilId + 1;
+          if (nextId <= COUNCILS_DATA.length && !appState.unlockedCouncils[nextId]) {
+            appState.unlockedCouncils[nextId] = true;
+            newlyUnlockedCouncil = COUNCILS_DATA.find((c) => c.id === nextId);
+          }
+        }
+
+        const allCouncilSolved = council.questions.every((_, idx) => !!appState.answeredCorrectly[`${councilId}-${idx}`]);
+        if (allCouncilSolved) {
+          appState.completedCouncils[councilId] = true;
+        }
+
+        appState.lastFeedback = {
+          type: "correct",
+          text: newlyUnlockedCouncil
+            ? `Doğru (+10 Puan)! ${newlyUnlockedCouncil.id}. ${newlyUnlockedCouncil.name} kilidi açıldı! ${qObj.explain}`
+            : `Doğru (+10 Puan)! ${qObj.explain}`
+        };
+
+        renderHUD();
+        renderMapPins();
+        checkGrandFinale();
+
+        if (newlyUnlockedCouncil) {
+          showToast(`🔓 ${newlyUnlockedCouncil.id}. ${newlyUnlockedCouncil.name} kilidi açıldı!`);
+        }
+
+        if (qIdx + 1 < council.questions.length) {
+          appState.currentQuestionIndex = qIdx + 1;
+        }
+        renderActiveStation();
+      } else {
+        playWrongSound();
+        const prevLives = appState.lives;
+        appState.lives = Math.max(0, appState.lives - 1);
+        const lostIdx = prevLives - 1;
+        appState.lastFeedback = {
+          type: "wrong",
+          text: `Yanlış seçim! Bir ✝ hakkınız eksildi (Kalan Hak: ${appState.lives}/3). İpucu: ${council.titleShort}.`
+        };
+        renderHUD();
+        renderCrossLives(lostIdx);
+        renderActiveStation();
+      }
+    }
+
+    function nextQuestion() {
+      playClickSound();
+      const council = COUNCILS_DATA.find((c) => c.id === appState.selectedCouncilId) || COUNCILS_DATA[0];
+      appState.currentQuestionIndex = (appState.currentQuestionIndex + 1) % council.questions.length;
+      appState.lastFeedback = null;
+      renderActiveStation();
+    }
+
+    function prevQuestion() {
+      playClickSound();
+      const council = COUNCILS_DATA.find((c) => c.id === appState.selectedCouncilId) || COUNCILS_DATA[0];
+      appState.currentQuestionIndex =
+        (appState.currentQuestionIndex - 1 + council.questions.length) % council.questions.length;
+      appState.lastFeedback = null;
+      renderActiveStation();
+    }
+
+    function checkGrandFinale() {
+      const completedCount = Object.keys(appState.completedCouncils).length;
+      const finaleSec = document.getElementById("grand-finale-section");
+      if (completedCount === COUNCILS_DATA.length && finaleSec.classList.contains("hidden")) {
+        finaleSec.classList.remove("hidden");
+        playGrandFinaleSound();
+        showToast("✦ Tüm 7 Ekümenik Konsil tamamlandı! 3D Final sahnesi açıldı!");
+        setTimeout(() => {
+          finaleSec.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 250);
+      }
+    }
+
+    function resetFullJourney() {
+      playClickSound();
+      appState.score = 0;
+      appState.lives = 3;
+      appState.selectedCouncilId = 1;
+      appState.answeredCorrectly = {};
+      appState.completedCouncils = {};
+      appState.unlockedCouncils = { 1: true };
+      appState.currentQuestionIndex = 0;
+      appState.lastFeedback = null;
+      document.getElementById("grand-finale-section").classList.add("hidden");
+      renderHUD();
+      renderMapPins();
+      renderActiveStation();
+      showToast("Yolculuk sıfırlandı; 1. konsilden itibaren yeniden başlayabilirsiniz.");
+    }
+
+    function openMenuDrawer(tabName = "map") {
+      playClickSound();
+      appState.activeMenuTab = tabName;
+      const backdrop = document.getElementById("menu-drawer-backdrop");
+      backdrop.classList.remove("hidden");
+      renderMenuDrawer();
+    }
+
+    function closeMenuDrawer() {
+      playClickSound();
+      document.getElementById("menu-drawer-backdrop").classList.add("hidden");
+    }
+
+    function renderMenuDrawer() {
+      const tabs = document.querySelectorAll(".menu-tab-btn");
+      tabs.forEach((btn) => {
+        const isActive = btn.dataset.menuTab === appState.activeMenuTab;
+        btn.className = `menu-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap cursor-pointer transition ${
+          isActive
+            ? "bg-amber-400 text-slate-950 shadow"
+            : "bg-slate-800/80 text-slate-200 hover:bg-slate-700"
+        }`;
+      });
+
+      const body = document.getElementById("menu-drawer-body");
+      if (appState.activeMenuTab === "map") {
+        body.innerHTML = renderMenuMapTab();
+      } else if (appState.activeMenuTab === "content") {
+        body.innerHTML = renderMenuContentTab();
+      } else if (appState.activeMenuTab === "concept") {
+        body.innerHTML = renderMenuConceptMapTab();
+      } else if (appState.activeMenuTab === "info") {
+        body.innerHTML = renderMenuInfoTab();
+      } else if (appState.activeMenuTab === "contact") {
+        body.innerHTML = renderMenuContactTab();
+      }
+    }
+
+    function renderMenuMapTab() {
+      return `
+        <div class="space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-900/85 border border-amber-400/25">
+            <h3 class="text-lg font-bold text-amber-300 mb-1">Konsül Haritası &amp; Tarihî Merkezler</h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              İlk 7 Ekümenik Konsil; İznik, Konstantinopolis (İstanbul), Efes ve Kadıköy (Kalkedon) merkezlerinde toplanmış; Doğu ve Batı kilise tarihinin itikadi ve kurumsal hatlarını belirlemiştir.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${COUNCILS_DATA.map((c) => {
+              const unlocked = isCouncilUnlocked(c.id);
+              return `
+              <div class="p-4 rounded-2xl panel-3d flex flex-col justify-between gap-2">
+                <div>
+                  <div class="flex items-center justify-between text-xs text-amber-300 font-bold">
+                    <span>${c.orderLabel}</span>
+                    <span>${c.year}</span>
+                  </div>
+                  <div class="text-base font-bold text-white mt-1">${unlocked ? c.symbol : "🔒"} ${c.name}</div>
+                  <div class="text-xs text-purple-200 mt-0.5">📍 ${c.location} • 👑 ${c.emperor}</div>
+                  <p class="text-xs text-slate-300 mt-2 leading-relaxed">${c.summary}</p>
+                </div>
+                <button
+                  type="button"
+                  onclick="closeMenuDrawer(); focusCouncil(${c.id});"
+                  class="btn-3d mt-2 py-2 px-3 rounded-xl ${
+                    unlocked
+                      ? "bg-amber-400/20 hover:bg-amber-400/35 border border-amber-300/40 text-amber-200"
+                      : "bg-slate-800/80 border border-slate-700 text-slate-400"
+                  } text-xs font-bold cursor-pointer self-start"
+                >
+                  ${unlocked ? "Haritada Aç &amp; Oyna →" : "🔒 Kilitli (Önceki Soruları Bilin)"}
+                </button>
+              </div>
+            `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMenuContentTab() {
+      return `
+        <div class="space-y-4">
+          <div class="p-4 rounded-2xl bg-purple-950/40 border border-purple-400/35 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-purple-200">
+              3 Aralık Ders Notları &amp; Konsil Metinleri
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+              Elif Tokay Hoca'nın 3 Aralık dersinde alınmış olan ders notlarının içerisindeki bilgiler de mevcuttur.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl panel-3d space-y-2.5 text-xs sm:text-sm text-slate-200">
+            <h4 class="font-bold text-amber-300 text-sm sm:text-base">
+              3 Aralık Ders Notları — Hıristiyanlık Tarihi, İnanç &amp; Konsil Özeti
+            </h4>
+            <p class="leading-relaxed">
+              <strong class="text-amber-200">Erken Dönem &amp; Metinler:</strong> 313 Milano Fermanı öncesinde Hıristiyanlık Roma'da gayriresmi/yasak konumdaydı (Mitraizm halk tabanına çok inmemişti, Julianus gibi istisnalar vardı). Metin katmanları olarak 1) Havariler / Yeni Ahit, 2) Apostolik Babalar, 3) Apolojistler ve 4) Kilise Babaları yer alır.
+            </p>
+            <p class="leading-relaxed">
+              <strong class="text-purple-200">İznik, 1. İstanbul &amp; Teslis:</strong> İznik'te Arius ihtilafı ve Baba-Oğul (Logos / Kelam) eşitliği tartışılmış; 381 1. İstanbul Konsili'nde Kutsal Ruh'un ilahiliği kabul edilerek Teslis'teki 3 şahıs (Baba-Oğul-Kutsal Ruh) çerçevesi pekişmiştir.
+            </p>
+            <p class="leading-relaxed">
+              <strong class="text-amber-200">Efes, Kadıköy &amp; Monotelitizm:</strong> 431 Efes'te Nestorius'un 'Theotokos' (Tanrı doğuran) yerine 'Kristotokos' / 'Anthropotokos' yaklaşımına karşı Meryem'in 'Theotokos' olduğu kabul edilmiştir. 451 Kadıköy'de Mesih'in başından beri iki tabiata sahip olduğu (aynı anda %100 insan ve %100 Tanrı) vurgulanmış; Süryani, Ermeni, Etiyopya ve Eritre gibi kiliselerle ayrışma görülmüştür. 680–681 İstanbul konsilinde Monotelitizm reddedilmiş; 787 İznik'te ikonalara tazim kabul edilmiştir.
+            </p>
+            <p class="leading-relaxed">
+              <strong class="text-emerald-300">1054 Ayrılığı, Reformasyon &amp; II. Vatikan:</strong> 1054'te Doğu-Batı kopuşu yaşanmış; 1517'de Martin Luther'in 95 maddesiyle başlayan Protestan Reformasyonunda <em>Sola fide</em> (sadece iman), <em>Sola scriptura</em> (sadece Kitap) ve <em>Sola gratia</em> (sadece lütuf) ilkeleri öne çıkmıştır. II. Vatikan Konsili'nde ise <em>Ad gentes</em> ve <em>Nostra aetate</em> gibi metinler yer almıştır.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl panel-3d space-y-2 text-xs sm:text-sm text-slate-200">
+            <h4 class="font-bold text-amber-300 text-sm sm:text-base">
+              3 Aralık Ders Notları — Yahudi Grupları ve Kültürel Coğrafya Notları
+            </h4>
+            <p class="leading-relaxed">
+              <strong class="text-amber-200">Eski Mezhepler:</strong> Sadukiler (mabet/ruhban, harfi yorum, <em>olam ha-ba</em> yaklaşımı), Ferisiler (Talmud/şifahi hukuk), Esseniler (münzevi yaşam, mikve, evlenmeme), Zelotlar (Masada direnişi), Samiriler (Gerizim dağı, kurban) ve Karailer (Anan ben David, Talmud karşıtı, yalnızca Tanah).
+            </p>
+            <p class="leading-relaxed">
+              <strong class="text-purple-200">Kültürel Coğrafya &amp; Haskala:</strong> Eşkenazlar (Avrupa, Yidiş, Holokost), Sefaradlar (Akdeniz, İspanyolca/Ladino, matbaa, Osmanlı/Türkiye'ye yerleşenler), Mizrahiler/Mustarabin, Beta İsrail ve 1780'lerde başlayan Haskala (Yahudi aydınlanması) ile Ortodoks, Muhafazakâr, Reform ve Yeniden Yapılandırmacı çizgiler not edilmiştir.
+            </p>
+          </div>
+
+          ${COUNCILS_DATA.map(
+            (c) => `
+            <article class="p-4 sm:p-5 rounded-2xl panel-3d space-y-2.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-700/70 pb-2">
+                <h4 class="font-bold text-base text-amber-200">${c.symbol} ${c.id}. ${c.name} (${c.year})</h4>
+                <span class="text-xs px-2.5 py-0.5 rounded-full bg-slate-800 text-purple-200 border border-purple-400/25">
+                  ${c.location} • ${c.emperor}
+                </span>
+              </div>
+              <div class="text-xs sm:text-sm space-y-2 text-slate-200 leading-relaxed">
+                <p><strong class="text-amber-300">Tarihî &amp; Dini Arka Plan:</strong> ${c.detailedNotes.arkaPlan}</p>
+                <p><strong class="text-purple-200">Teolojik Tartışma:</strong> ${c.detailedNotes.tartisma}</p>
+                <p><strong class="text-emerald-300">Kararlar ve Tarihsel Sonuç:</strong> ${c.detailedNotes.kararlar}</p>
+              </div>
+            </article>
+          `
+          ).join("")}
+        </div>
+      `;
+    }
+
+    function renderMenuConceptMapTab() {
+      return `
+        <div class="space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-900/90 border border-amber-400/30">
+            <h3 class="text-lg font-bold text-amber-300">🕸️ 7 Ekümenik Konsil &amp; Hıristiyanlık Tarihi Kavram Haritası</h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-1">
+              Elif Tokay Hoca'nın 3 Aralık dersinde alınmış olan ders notlarının içerisindeki bilgiler de mevcuttur.
+            </p>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-[#070b14] border border-amber-400/25 overflow-x-auto">
+            <svg viewBox="0 0 860 470" class="w-full min-w-[680px] h-auto">
+              <defs>
+                <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#f0be5b" />
+                </marker>
+                <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#c99cf5" />
+                </marker>
+              </defs>
+
+              <line x1="430" y1="72" x2="210" y2="155" stroke="#f0be5b" stroke-width="2" marker-end="url(#arrowGold)" />
+              <line x1="430" y1="72" x2="650" y2="155" stroke="#c99cf5" stroke-width="2" marker-end="url(#arrowPurple)" />
+              <line x1="430" y1="72" x2="430" y2="165" stroke="#f0be5b" stroke-width="2" marker-end="url(#arrowGold)" />
+
+              <line x1="430" y1="205" x2="115" y2="285" stroke="#f0be5b" stroke-width="1.6" marker-end="url(#arrowGold)" />
+              <line x1="430" y1="205" x2="255" y2="285" stroke="#c99cf5" stroke-width="1.6" marker-end="url(#arrowPurple)" />
+              <line x1="430" y1="205" x2="395" y2="285" stroke="#c99cf5" stroke-width="1.6" marker-end="url(#arrowPurple)" />
+              <line x1="430" y1="205" x2="535" y2="285" stroke="#c99cf5" stroke-width="1.6" marker-end="url(#arrowPurple)" />
+              <line x1="430" y1="205" x2="675" y2="285" stroke="#c99cf5" stroke-width="1.6" marker-end="url(#arrowPurple)" />
+
+              <line x1="255" y1="335" x2="255" y2="395" stroke="#c99cf5" stroke-width="1.6" marker-end="url(#arrowPurple)" />
+              <line x1="535" y1="335" x2="535" y2="395" stroke="#f0be5b" stroke-width="1.6" marker-end="url(#arrowGold)" />
+
+              <rect x="295" y="20" width="270" height="52" rx="14" fill="#231936" stroke="#f0be5b" stroke-width="2" />
+              <text x="430" y="42" text-anchor="middle" fill="#ffe7ab" font-size="13" font-weight="bold">KONSİL &amp; SİNOD GELENEĞİ</text>
+              <text x="430" y="60" text-anchor="middle" fill="#cbd5e1" font-size="11">3 Aralık Ders Notları &amp; Kaynaklar</text>
+
+              <rect x="75" y="150" width="270" height="52" rx="12" fill="#182238" stroke="#f0be5b" stroke-width="1.5" />
+              <text x="210" y="172" text-anchor="middle" fill="#f0be5b" font-size="12" font-weight="bold">DERS &amp; KAYNAK LİSTESİ</text>
+              <text x="210" y="190" text-anchor="middle" fill="#e2e8f0" font-size="10">M. Aydın • A. Yalduz • Hıristiyan Tarihi • Elif Tokay</text>
+
+              <rect x="315" y="162" width="230" height="46" rx="12" fill="#371d4d" stroke="#d8b4fe" stroke-width="1.8" />
+              <text x="430" y="183" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="bold">7 EKÜMENİK KONSİL (325–787)</text>
+              <text x="430" y="199" text-anchor="middle" fill="#e9d5ff" font-size="10">İtikat, Teslis, Kristoloji &amp; İkonalar</text>
+
+              <rect x="515" y="150" width="270" height="52" rx="12" fill="#1d1834" stroke="#c99cf5" stroke-width="1.5" />
+              <text x="650" y="172" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="bold">OTORİTE &amp; TARİH ÇİZGİSİ</text>
+              <text x="650" y="190" text-anchor="middle" fill="#cbd5e1" font-size="10.5">Justinianus • 1054 • 1517 • II. Vatikan</text>
+
+              <rect x="42" y="285" width="146" height="50" rx="10" fill="#162033" stroke="#f0be5b" stroke-width="1.4" />
+              <text x="115" y="305" text-anchor="middle" fill="#ffe7ab" font-size="11" font-weight="bold">1. İznik (325)</text>
+              <text x="115" y="322" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Homoousios • Arius</text>
+
+              <rect x="182" y="285" width="146" height="50" rx="10" fill="#221736" stroke="#c99cf5" stroke-width="1.4" />
+              <text x="255" y="305" text-anchor="middle" fill="#f3dcff" font-size="11" font-weight="bold">2. İstanbul I (381)</text>
+              <text x="255" y="322" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Kutsal Ruh • Teslis</text>
+
+              <rect x="322" y="285" width="146" height="50" rx="10" fill="#221736" stroke="#c99cf5" stroke-width="1.4" />
+              <text x="395" y="305" text-anchor="middle" fill="#f3dcff" font-size="11" font-weight="bold">3. Efes (431)</text>
+              <text x="395" y="322" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Theotokos • Nestorius</text>
+
+              <rect x="462" y="285" width="146" height="50" rx="10" fill="#221736" stroke="#c99cf5" stroke-width="1.4" />
+              <text x="535" y="305" text-anchor="middle" fill="#f3dcff" font-size="11" font-weight="bold">4. Kadıköy (451)</text>
+              <text x="535" y="322" text-anchor="middle" fill="#cbd5e1" font-size="9.5">İki Tabiat • Doğu Ayrılığı</text>
+
+              <rect x="602" y="285" width="216" height="50" rx="10" fill="#221736" stroke="#c99cf5" stroke-width="1.4" />
+              <text x="710" y="305" text-anchor="middle" fill="#f3dcff" font-size="11" font-weight="bold">5. İstanbul II (553) &amp; 6. III (680-81)</text>
+              <text x="710" y="322" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Üç Konu • Monotelitizm</text>
+
+              <rect x="135" y="395" width="240" height="50" rx="10" fill="#182238" stroke="#c99cf5" stroke-width="1.4" />
+              <text x="255" y="415" text-anchor="middle" fill="#f3dcff" font-size="11" font-weight="bold">Metin &amp; Mezhep Katmanları</text>
+              <text x="255" y="432" text-anchor="middle" fill="#cbd5e1" font-size="9.5">Yeni Ahit • Babalar • Yahudi Notları</text>
+
+              <rect x="415" y="395" width="240" height="50" rx="10" fill="#182238" stroke="#f0be5b" stroke-width="1.4" />
+              <text x="535" y="415" text-anchor="middle" fill="#ffe7ab" font-size="11" font-weight="bold">7. İznik II (787) &amp; Sonrası</text>
+              <text x="535" y="432" text-anchor="middle" fill="#cbd5e1" font-size="9.5">İkonalara Tazim • Reform • II. Vatikan</text>
+            </svg>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMenuInfoTab() {
+      return `
+        <div class="space-y-4 text-xs sm:text-sm text-slate-200 leading-relaxed">
+          <div class="p-4 sm:p-5 rounded-2xl panel-3d border-l-4 border-l-amber-400 space-y-2">
+            <h3 class="text-base sm:text-lg font-bold text-amber-300">
+              Ders Notu &amp; Kaynak Bilgisi
+            </h3>
+            <p>
+              Elif Tokay Hoca'nın 3 Aralık dersinde alınmış olan ders notlarının içerisindeki bilgiler de mevcuttur.
+            </p>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl panel-3d space-y-2.5">
+            <h4 class="font-bold text-amber-200 text-sm sm:text-base">
+              Kaynaklar
+            </h4>
+            <ul class="list-disc pl-5 space-y-1.5 text-slate-200">
+              <li><strong>Prof. Dr. Mehmet Aydın</strong> – <em>Hıristiyan Konsillerine Genel Bir Bakış</em></li>
+              <li><strong>Arş. Gör. Alparslan Yalduz (U.Ü. İlahiyat Fakültesi)</strong> – <em>Konsillerin Hıristiyanlık Tarihindeki Yeri ve İznik Konsili</em></li>
+              <li><strong>Hıristiyan Tarihi Ders İçerik PDF</strong></li>
+              <li><strong>Elif Tokay Hoca</strong> – <em>3 Aralık Ders Anlatımı</em></li>
+            </ul>
+          </div>
+
+          <div class="p-4 sm:p-5 rounded-2xl panel-3d space-y-2">
+            <h4 class="font-bold text-purple-200 text-sm sm:text-base">
+              3 Aralık Ders Notlarından Eklenen Temel Başlıklar
+            </h4>
+            <p>
+              Milano Fermanı ve erken dönem metinleri (Yeni Ahit, Apostolik Babalar, Apolojistler, Kilise Babaları), 325 İznik ve Arius/Logos tartışması, 381 1. İstanbul ve Kutsal Ruh, 431 Efes ve Nestorius/<em>Theotokos</em>, 451 Kadıköy ve iki tabiat (%100 insan / %100 Tanrı, Süryani/Ermeni/Etiyopya/Eritre çizgileri), 680–681 Monotelitizm, 787 II. İznik ve ikonalara tazim, 1054 ayrılığı, 1517 Reformasyon (<em>Sola fide</em>, <em>Sola scriptura</em>, <em>Sola gratia</em>), II. Vatikan (<em>Ad gentes</em>, <em>Nostra aetate</em>) ile Yahudi mezhepleri ve kültürel coğrafya notları eklenmiştir.
+            </p>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderMenuContactTab() {
+      const preservedEmail = "esmanurkaraca896@gmail.com";
+      return `
+        <div class="p-5 sm:p-6 rounded-2xl panel-3d space-y-4 max-w-xl">
+          <h3 class="text-lg sm:text-xl font-bold text-amber-300">İletişim Bilgileri</h3>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
+            Bu çalışmayı, derslere hazırlanan arkadaşlara ve konuyu öğrenmek isteyenlere <strong>küçük de olsa bir yarar sağlamak</strong> niyetiyle hazırladım. Görüş, not katkısı ve paylaşımlarınız için aşağıdaki iletişim bilgilerinden ulaşabilirsiniz:
+          </p>
+
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-amber-400/25 space-y-3 text-sm">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-slate-400 block">Hazırlayan / İletişim Kişisi</span>
+              <strong class="text-white text-base">Esma Nur Karaca</strong>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-slate-800">
+              <div>
+                <span class="text-xs uppercase tracking-wider text-slate-400 block">E-posta Adresi</span>
+                <a href="mailto:${preservedEmail}" class="text-amber-300 font-semibold hover:underline break-all">
+                  ${preservedEmail}
+                </a>
+              </div>
+              <button
+                type="button"
+                onclick="copyEmailAddress('${preservedEmail}')"
+                class="btn-3d px-3 py-1.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/35 border border-amber-300/40 text-amber-200 text-xs font-bold cursor-pointer"
+              >
+                Kopyala
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function copyEmailAddress(email) {
+      playClickSound();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).catch(() => {});
+      }
+      showToast(`E-posta kopyalandı: ${email}`);
+    }
+
+    function openModal(type) {
+      playClickSound();
+      if (type === "report") {
+        renderReportModal();
+        document.getElementById("report-modal-backdrop").classList.remove("hidden");
+      }
+    }
+
+    function closeReportModal() {
+      playClickSound();
+      document.getElementById("report-modal-backdrop").classList.add("hidden");
+    }
+
+    function renderReportModal() {
+      const card = document.getElementById("report-modal-card");
+      const correctCount = Object.keys(appState.answeredCorrectly).length;
+      const completionPct = Math.round((correctCount / TOTAL_QUESTIONS) * 100);
+      const completedCouncilsCount = Object.keys(appState.completedCouncils).length;
+
+      card.innerHTML = `
+        <div class="flex items-center justify-between border-b border-amber-400/25 pb-3">
+          <div>
+            <span class="text-xs uppercase tracking-widest text-amber-300 font-bold">Soru Başı 10 Puan • Yüzde Tamamlama</span>
+            <h2 class="text-xl sm:text-2xl font-bold text-white">Yolculuk Karnesi</h2>
+          </div>
+          <button
+            type="button"
+            onclick="closeReportModal()"
+            class="btn-3d px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs sm:text-sm font-bold cursor-pointer"
+          >
+            ✕ Kapat
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-amber-400/30">
+            <div class="text-xs text-slate-400">Toplam Puan</div>
+            <div class="text-2xl font-extrabold text-amber-300 mt-1">
+              ${appState.score} <span class="text-sm font-semibold text-slate-400">/ ${MAX_SCORE}</span>
+            </div>
+            <div class="text-[11px] text-slate-300 mt-1">Her doğru soru +10 puan</div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-emerald-400/30">
+            <div class="text-xs text-slate-400">Yolculuk Tamamlama Oranı</div>
+            <div class="text-2xl font-extrabold text-emerald-300 mt-1">%${completionPct}</div>
+            <div class="text-[11px] text-slate-300 mt-1">${correctCount} / ${TOTAL_QUESTIONS} soru doğru</div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-purple-400/30">
+            <div class="text-xs text-slate-400">Tamamlanan Konsil</div>
+            <div class="text-2xl font-extrabold text-purple-200 mt-1">
+              ${completedCouncilsCount} / ${COUNCILS_DATA.length}
+            </div>
+            <div class="text-[11px] text-slate-300 mt-1">Kalan Haç Hakkı: ${appState.lives} / 3</div>
+          </div>
+        </div>
+
+        <div class="space-y-1.5">
+          <div class="flex justify-between text-xs font-semibold text-slate-200">
+            <span>Genel İlerleme</span>
+            <span class="text-amber-300">%${completionPct} Tamamlandı</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-slate-950 border border-slate-700 overflow-hidden">
+            <div
+              class="h-full rounded-full bg-gradient-to-r from-amber-400 via-purple-400 to-emerald-400 transition-all duration-500"
+              style="width: ${completionPct}%;"
+            ></div>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="text-sm font-bold text-amber-200 uppercase tracking-wider">Konsil Bazında Puan Tablosu</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${COUNCILS_DATA.map((c) => {
+              const solvedInCouncil = c.questions.filter((_, idx) => !!appState.answeredCorrectly[`${c.id}-${idx}`]).length;
+              const councilPts = solvedInCouncil * POINTS_PER_QUESTION;
+              const councilMax = c.questions.length * POINTS_PER_QUESTION;
+              return `
+                <div class="p-3 rounded-2xl bg-slate-950/70 border border-slate-800 flex items-center justify-between gap-2">
+                  <div>
+                    <div class="text-xs sm:text-sm font-bold text-white">${c.symbol} ${c.id}. ${c.name}</div>
+                    <div class="text-[11px] text-slate-400">${c.year} • ${c.location}</div>
+                  </div>
+                  <div class="text-right">
+                    <div class="text-xs sm:text-sm font-extrabold text-amber-300">${councilPts} / ${councilMax} P</div>
+                    <div class="text-[10px] text-emerald-300">${solvedInCouncil}/${c.questions.length} Doğru</div>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      initSplashScreen();
+
+      document.getElementById("hamburger-btn").addEventListener("click", () => openMenuDrawer("concept"));
+      document.getElementById("close-menu-btn").addEventListener("click", closeMenuDrawer);
+      document.getElementById("menu-drawer-backdrop").addEventListener("click", (e) => {
+        if (e.target.id === "menu-drawer-backdrop") closeMenuDrawer();
+      });
+
+      document.querySelectorAll(".menu-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          playClickSound();
+          appState.activeMenuTab = btn.dataset.menuTab;
+          renderMenuDrawer();
+        });
+      });
+
+      document.getElementById("open-report-btn").addEventListener("click", () => openModal("report"));
+      document.getElementById("report-modal-backdrop").addEventListener("click", (e) => {
+        if (e.target.id === "report-modal-backdrop") closeReportModal();
+      });
+
+      document.getElementById("open-concept-map-quick-btn").addEventListener("click", () => openMenuDrawer("concept"));
+      document.getElementById("open-notes-quick-btn").addEventListener("click", () => openMenuDrawer("content"));
+
+      document.getElementById("mode-brief-btn").addEventListener("click", () => setStationMode("brief"));
+      document.getElementById("mode-quiz-btn").addEventListener("click", () => setStationMode("quiz"));
+
+      document.getElementById("sound-toggle-btn").addEventListener("click", () => {
+        appState.soundEnabled = !appState.soundEnabled;
+        const btn = document.getElementById("sound-toggle-btn");
+        btn.textContent = appState.soundEnabled ? "🔊" : "🔇";
+        if (appState.soundEnabled) {
+          playClickSound();
+          showToast("Ses efektleri açıldı.");
+        } else {
+          showToast("Ses efektleri kapatıldı.");
+        }
+      });
+
+      renderHUD();
+      renderMapPins();
+      renderActiveStation();
+    });
+  </script>
+</body>
+</html>
